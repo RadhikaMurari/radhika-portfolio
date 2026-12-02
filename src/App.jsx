@@ -220,7 +220,7 @@ function App() {
       <header className="site-header">
         <nav className="nav container" aria-label="Main navigation">
           <a className="brand" href="#home" onClick={closeMenu}>
-            radhika<span>.</span>
+            Radhika Murari
           </a>
 
           <button
@@ -586,7 +586,7 @@ function App() {
 
       <footer className="site-footer">
         <div className="container footer-inner">
-          <a className="brand" href="#home">radhika<span>.</span></a>
+          <a className="brand" href="#home">Radhika Murari</a>
           <p>Designed & built with React.</p>
           <a href="#home" className="back-to-top">BACK TO TOP ↑</a>
         </div>
